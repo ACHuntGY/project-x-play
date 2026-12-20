@@ -1,0 +1,21 @@
+PROJECT X - DRUCKANLEITUNG
+
+Dateien:
+- Project-X-Geschenkpaket.pdf: Agentenbrief, QR, Missionsübersicht, Archivkarte, Vorbereitung und Umschlagetiketten
+- Project-X-Umschlagetiketten.pdf: Etiketten allein zum Ausschneiden
+- project-x-qr.png: QR-Code allein
+
+Spiel-Link:
+https://achuntgy.github.io/project-x-play/
+
+Empfohlenes Drucken:
+- DIN A4
+- 100 % Größe / nicht an Seitengröße anpassen
+- Farbversion für die optimale Optik
+- Umschlagetiketten auf etwas kräftigerem Papier oder auf Klebeetiketten
+- Agentenbrief und Archivkarte einseitig ausdrucken
+
+Vor dem Geschenk:
+1. Seite in einem privaten Browser öffnen und Mission 01 starten.
+2. Browserdaten der Seite löschen, damit der Beschenkte bei Mission 01 beginnt.
+3. QR-Code testen.
